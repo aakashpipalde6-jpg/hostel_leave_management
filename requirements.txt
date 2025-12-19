@@ -1,0 +1,20 @@
+# Core framework
+Django>=4.2,<5.0
+
+# Static file handling & deployment
+whitenoise>=6.4.0
+gunicorn>=20.1.0
+
+# Database (PostgreSQL driver; remove if using SQLite)
+psycopg2-binary>=2.9.6
+
+# Image handling
+Pillow>=9.0.0
+
+# Helpful tooling for forms/templates
+django-crispy-forms>=2.2
+crispy-bootstrap5>=0.6
+
+# Environment/config parsing
+django-environ>=0.9.0
+python-dotenv>=1.0.0
